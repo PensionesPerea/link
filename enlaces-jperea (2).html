@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Perea Abogados - Contacto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #000000;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 40px rgba(192, 161, 115, 0.3);
+            border: 2px solid #c0a173;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: #c0a173;
+            border-radius: 15px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 52px;
+            color: white;
+            font-weight: 700;
+            font-family: 'Outfit', sans-serif;
+            letter-spacing: -3px;
+        }
+
+        h1 {
+            font-size: 26px;
+            color: #000000;
+            margin-bottom: 8px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: #c0a173;
+            font-size: 13px;
+            line-height: 1.4;
+            font-family: 'Inter', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 500;
+        }
+
+        .section-title {
+            font-size: 13px;
+            color: #c0a173;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 25px 0 15px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .link-button {
+            display: flex;
+            align-items: center;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            font-weight: 500;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .link-button:active {
+            transform: scale(0.98);
+        }
+
+        .link-button .icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .link-button .text {
+            flex: 1;
+        }
+
+        .link-button .label {
+            display: block;
+            font-size: 17px;
+            margin-bottom: 3px;
+        }
+
+        .link-button .sublabel {
+            display: block;
+            font-size: 13px;
+            color: #888;
+        }
+
+        /* Estilos específicos por tipo */
+        .whatsapp {
+            background: #25D366;
+            border-color: #25D366;
+            color: white;
+        }
+
+        .whatsapp .icon {
+            background: white;
+            color: #25D366;
+        }
+
+        .phone {
+            background: #007bff;
+            border-color: #007bff;
+            color: white;
+        }
+
+        .phone .icon {
+            background: white;
+            color: #007bff;
+        }
+
+        .social .icon {
+            background: #f5f5f5;
+        }
+
+        .instagram .icon {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+        }
+
+        .facebook .icon {
+            background: #1877f2;
+            color: white;
+        }
+
+        .tiktok .icon {
+            background: #000;
+            color: white;
+        }
+
+        .website .icon {
+            background: #c0a173;
+            color: white;
+        }
+
+        .maps {
+            background: #34A853;
+            border-color: #34A853;
+            color: white;
+        }
+
+        .maps .icon {
+            background: white;
+            color: #34A853;
+        }
+
+        .address {
+            background: #f8f5f0;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            border-left: 4px solid #c0a173;
+        }
+
+        .address strong {
+            color: #000;
+            display: block;
+            margin-bottom: 5px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+        }
+
+        /* Formulario de mensajes */
+        .message-form {
+            background: #f8f5f0;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 15px;
+            border: 1px solid #c0a173;
+        }
+
+        .message-form h3 {
+            font-size: 16px;
+            color: #000;
+            margin-bottom: 15px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 15px;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 15px;
+            background: #c0a173;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background: #a88f65;
+        }
+
+        .submit-button:active {
+            transform: scale(0.98);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #c0a173;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">JP</div>
+            <h1>Jorge Perea Abogados</h1>
+            <p class="subtitle">Especialistas en Pensiones IMSS e ISSSTE</p>
+        </div>
+
+        <!-- Contacto Inmediato -->
+        <div class="section-title">📞 Contáctanos Ahora</div>
+        
+        <a href="https://wa.me/5218116805364?text=Hola,%20necesito%20información%20sobre%20pensiones" class="link-button whatsapp">
+            <div class="icon">💬</div>
+            <div class="text">
+                <span class="label">Chatear por WhatsApp</span>
+                <span class="sublabel">Respuesta inmediata</span>
+            </div>
+        </a>
+
+        <a href="tel:+528183405000" class="link-button phone">
+            <div class="icon">📞</div>
+            <div class="text">
+                <span class="label">Llamar a Oficina</span>
+                <span class="sublabel">(81) 8340-5000</span>
+            </div>
+        </a>
+
+        <!-- Redes Sociales -->
+        <div class="section-title">🌐 Síguenos</div>
+
+        <a href="https://www.facebook.com/JPereaAbogados/?locale=es_LA" target="_blank" class="link-button social facebook">
+            <div class="icon">f</div>
+            <div class="text">
+                <span class="label">Facebook</span>
+                <span class="sublabel">@JPereaAbogados</span>
+            </div>
+        </a>
+
+        <a href="https://www.instagram.com/jpensionesmty/" target="_blank" class="link-button social instagram">
+            <div class="icon">📷</div>
+            <div class="text">
+                <span class="label">Instagram</span>
+                <span class="sublabel">@jpensionesmty</span>
+            </div>
+        </a>
+
+        <a href="https://www.tiktok.com/@licjorgeperea" target="_blank" class="link-button social tiktok">
+            <div class="icon">♪</div>
+            <div class="text">
+                <span class="label">TikTok</span>
+                <span class="sublabel">@licjorgeperea</span>
+            </div>
+        </a>
+
+        <a href="https://www.pensionesperea.com/" target="_blank" class="link-button social website">
+            <div class="icon">🌐</div>
+            <div class="text">
+                <span class="label">Página Web</span>
+                <span class="sublabel">www.pensionesperea.com</span>
+            </div>
+        </a>
+
+        <!-- Ubicación -->
+        <div class="section-title">📍 Visítanos</div>
+
+        <a href="https://www.google.com/maps/place/Aramberri,+Calle+Joaqu%C3%ADn+G.+Leal+Nte.+1713+Esq-2do+Piso+Despacho+1703,+64000+Monterrey,+N.L." target="_blank" class="link-button maps">
+            <div class="icon">📍</div>
+            <div class="text">
+                <span class="label">Cómo Llegar</span>
+                <span class="sublabel">Abrir en Google Maps</span>
+            </div>
+        </a>
+
+        <div class="address">
+            <strong>Nuestra Oficina:</strong>
+            Calle Joaquín G. Leal Nte. 1713 Esq<br>
+            2do Piso, Despacho 1703<br>
+            Colonia Aramberri<br>
+            64000 Monterrey, N.L.
+        </div>
+
+        <!-- Formulario de Mensajes -->
+        <div class="section-title">✉️ Déjanos un Mensaje</div>
+
+        <div class="message-form">
+            <h3>Si es fuera de horario, llena tus datos:</h3>
+            <form id="messageForm">
+                <div class="form-group">
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos tu caso brevemente..." required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Enviar por WhatsApp</button>
+            </form>
+        </div>
+
+        <div class="footer">
+            © 2026 Jorge Perea Abogados<br>
+            Especialistas en Pensiones
+        </div>
+    </div>
+
+    <script>
+        // Enviar formulario directamente a WhatsApp con todos los datos
+        document.getElementById('messageForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener valores del formulario
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            // Obtener fecha y hora actual
+            const ahora = new Date();
+            const fecha = ahora.toLocaleDateString('es-MX', { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+            const hora = ahora.toLocaleTimeString('es-MX', { 
+                hour: '2-digit', 
+                minute: '2-digit' 
+            });
+            
+            // Detectar dispositivo
+            const dispositivo = /Mobile|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) 
+                ? 'Móvil' 
+                : 'Computadora';
+            
+            // Crear mensaje formateado para WhatsApp
+            const mensajeWhatsApp = `📋 *NUEVO CONTACTO - Página de Enlaces*
+
+👤 *Nombre:* ${nombre}
+📞 *Teléfono:* ${telefono}
+
+💬 *Mensaje:*
+${mensaje}
+
+---
+📅 *Fecha:* ${fecha}
+🕐 *Hora:* ${hora}
+📱 *Dispositivo:* ${dispositivo}`;
+            
+            // Codificar el mensaje para URL
+            const mensajeCodificado = encodeURIComponent(mensajeWhatsApp);
+            
+            // Abrir WhatsApp con el mensaje
+            const urlWhatsApp = `https://wa.me/5218116805364?text=${mensajeCodificado}`;
+            window.open(urlWhatsApp, '_blank');
+            
+            // Limpiar formulario después de enviar
+            this.reset();
+        });
+    </script>
+</body>
+</html>
